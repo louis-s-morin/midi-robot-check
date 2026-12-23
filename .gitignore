@@ -1,0 +1,6 @@
+# louis-s-morin/midi-robot-check
+node_modules/
+dist/
+.DS_Store
+*.swp
+.cache/
